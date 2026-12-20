@@ -91,6 +91,7 @@ AI 창업스쿨에서 창업 아이템, 준비 순서, 정부 지원까지 차�
 - 다시 봄: https://www.gipax.kr/dasibom/ — 혼자 사는 어르신·한부모·이혼·사별 후 혼자인 분의 취미 모임·말벗 커뮤니티(결혼 중개 아님)
 - 시니어 배움터: https://www.gipax.kr/baeum/ — 또래 선생님에게 스마트폰·건강·취미를 배우는 시니어 수업
 - 일하며 돌봄: https://www.gipax.kr/workcare/ — 직원 간병퇴직 예방 회사 점검·사내 규정 서식·직원 돌봄 상담
+- 치매 가족 지원 찾기: https://www.gipax.kr/dfamily/ — 치매 부모 가족이 받을 정부 지원(가족휴가제·가족 요양·치료관리비·통합돌봄) 찾기
 - 돌봄 가족 안부: https://www.gipax.kr/carer/ — 치매·간병 가족 돌봄 지침 점검과 주 1회 안부 전화
 - 병원 동행: https://www.gipax.kr/donghaeng/ — 진료 준비 체크리스트·진료 메모와 병원 동행 사전 신청
 - 집 고쳐 살기: https://www.gipax.kr/safehome/ — 부모님 집 30문항 안전 진단과 손잡이·미끄럼 방지 개조 계획
